@@ -1,56 +1,56 @@
 [
     {
         "category": "NY.gov",
-        "users": "1,438,664",
-        "percent": "4.00%",
-        "change": "up"
+        "users": "1,426,888",
+        "percent": "0.30%",
+        "change": "down"
     },
     {
         "category": "Governor",
-        "users": "491,758",
-        "percent": "38.80%",
-        "change": "up"
+        "users": "455,702",
+        "percent": "8.70%",
+        "change": "down"
     },
     {
         "category": "Department of Health",
-        "users": "1,598,826",
-        "percent": "17.80%",
-        "change": "up"
+        "users": "1,208,247",
+        "percent": "11.30%",
+        "change": "down"
     },
     {
         "category": "Department of Motor Vehicles",
-        "users": "2,764,511",
-        "percent": "5.00%",
+        "users": "2,764,441",
+        "percent": "3.30%",
         "change": "down"
     },
     {
         "category": "Department of Labor",
-        "users": "737,462",
-        "percent": "5.00%",
-        "change": "down"
-    },
-    {
-        "category": "Office of Temporary and Disability Assistance",
-        "users": "311,463",
-        "percent": "0.90%",
+        "users": "939,688",
+        "percent": "18.90%",
         "change": "up"
     },
     {
+        "category": "Office of Temporary and Disability Assistance",
+        "users": "305,480",
+        "percent": "9.00%",
+        "change": "down"
+    },
+    {
         "category": "Department of Taxation and Finance",
-        "users": "1,660,238",
-        "percent": "68.10%",
+        "users": "1,384,152",
+        "percent": "22.80%",
         "change": "up"
     },
     {
         "category": "NY State of Health",
-        "users": "785,832",
-        "percent": "3.30%",
+        "users": "1,184,964",
+        "percent": "38.60%",
         "change": "up"
     },
     {
         "category": "Office of General Services",
-        "users": "70,053",
-        "percent": "25.60%",
+        "users": "96,288",
+        "percent": "10.30%",
         "change": "up"
     }
 ]
